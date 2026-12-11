@@ -48,6 +48,7 @@ h1 em, h2 em { color: var(--gold); font-weight: 400; }
 .hero-art { min-height: 430px; position: relative; display: flex; align-items: center; justify-content: center; }
 .hero-image { position: absolute; overflow: hidden; background: #e9e1d5; box-shadow: 0 20px 55px rgba(58,37,18,.12); }
 .hero-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-image-main img { object-fit: contain; }
 .hero-image-main { z-index: 1; width: 55%; height: 365px; top: 26px; left: 20%; }
 .hero-image-side { width: 41%; height: 275px; right: 0; bottom: 16px; border: 8px solid var(--paper); }
 .hero-stamp { position: absolute; z-index: 2; bottom: 60px; left: 7%; width: 108px; height: 108px; border: 1px solid rgba(167,124,53,.62); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; background: rgba(248,245,239,.91); color: var(--gold); text-align: center; transform: rotate(-12deg); }
