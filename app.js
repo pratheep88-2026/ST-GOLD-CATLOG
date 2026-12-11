@@ -17,8 +17,7 @@ const loadMore = document.querySelector("#load-more");
 const dialog = document.querySelector("#product-dialog");
 const dialogImage = document.querySelector("#dialog-image");
 const dialogCategory = document.querySelector("#dialog-category");
-const dialogTitle = document.querySelector("#dialog-title");
-const dialogReference = document.querySelector("#dialog-reference");
+const dialogCode = document.querySelector("#dialog-code");
 const dialogInquiry = document.querySelector("#dialog-inquiry");
 
 function escapeHtml(value) {
@@ -35,14 +34,14 @@ function getFilteredProducts() {
   const query = state.query.trim().toLocaleLowerCase();
   const products = state.products.filter((product) => {
     const matchesCategory = state.category === "All designs" || product.category === state.category;
-    const matchesQuery = !query || `${product.title} ${product.category} ${product.reference}`.toLocaleLowerCase().includes(query);
+    const matchesQuery = !query || `${product.category} ${product.reference}`.toLocaleLowerCase().includes(query);
     return matchesCategory && matchesQuery;
   });
 
-  if (state.sort === "name") {
-    products.sort((a, b) => a.title.localeCompare(b.title));
+  if (state.sort === "reference") {
+    products.sort((a, b) => a.reference.localeCompare(b.reference));
   } else if (state.sort === "category") {
-    products.sort((a, b) => a.category.localeCompare(b.category) || a.title.localeCompare(b.title));
+    products.sort((a, b) => a.category.localeCompare(b.category) || a.reference.localeCompare(b.reference));
   }
   return products;
 }
@@ -63,12 +62,12 @@ function renderFilters() {
 
 function productCard(product, index) {
   return `<article class="product-card" style="animation-delay:${Math.min(index % PAGE_SIZE, 12) * 25}ms">
-    <button class="product-image-button" type="button" data-product-id="${escapeHtml(product.id)}" aria-label="View ${escapeHtml(product.title)}">
-      <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.title)}" loading="${index < 8 ? "eager" : "lazy"}" decoding="async">
+    <button class="product-image-button" type="button" data-product-id="${escapeHtml(product.id)}" aria-label="View ${escapeHtml(product.category)}, ${escapeHtml(product.reference)}">
+      <img src="${escapeHtml(product.image)}" alt="${escapeHtml(product.category)}, ${escapeHtml(product.reference)}" loading="${index < 8 ? "eager" : "lazy"}" decoding="async">
       <span class="image-view-label">View design ↗</span>
     </button>
     <div class="product-meta">
-      <div><p class="product-category">${escapeHtml(product.category)}</p><h3 class="product-title">${escapeHtml(product.title)}</h3></div>
+      <p class="product-category">${escapeHtml(product.category)}</p>
       <span class="product-ref">${escapeHtml(product.reference)}</span>
     </div>
   </article>`;
@@ -88,11 +87,10 @@ function renderProducts() {
 
 function openProduct(product) {
   dialogImage.src = product.image;
-  dialogImage.alt = product.title;
+  dialogImage.alt = `${product.category}, ${product.reference}`;
   dialogCategory.textContent = product.category;
-  dialogTitle.textContent = product.title;
-  dialogReference.textContent = `Design reference · ${product.reference}`;
-  const message = `Hello ST Gold Covering, I would like to enquire about ${product.title} (${product.category}, reference ${product.reference}).`;
+  dialogCode.textContent = product.reference;
+  const message = `Hello ST Gold Covering, I would like to enquire about ${product.category} (${product.reference}).`;
   dialogInquiry.href = `https://wa.me/?text=${encodeURIComponent(message)}`;
   dialog.showModal();
 }
