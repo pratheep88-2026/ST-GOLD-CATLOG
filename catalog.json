@@ -1,0 +1,1066 @@
+{
+  "productCount": 149,
+  "categories": {
+    "Coin Chain": 2,
+    "Dollar": 106,
+    "Harram": 7,
+    "Kai Vangi": 1,
+    "kalinga thurai": 1,
+    "KANDA BARANAM": 1,
+    "Karnapathiram": 9,
+    "Kireedam": 10,
+    "Mukuthi": 5,
+    "Naamam": 1,
+    "Natarajar": 1,
+    "Nethi Pattai": 1,
+    "Perumal Kai": 1,
+    "SANGU SAKARAM": 1,
+    "Thiri Soolam": 1,
+    "Vel": 1
+  },
+  "products": [
+    {
+      "id": "GOD JEWELL/Coin Chain/Ornate Gold Coin Necklace on Red Velvet.png",
+      "category": "Coin Chain",
+      "title": "Ornate Gold Coin Necklace on Red Velvet",
+      "reference": "ST-COINC-001",
+      "image": "optimized/Coin%20Chain/Ornate%20Gold%20Coin%20Necklace%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Coin Chain/Ornate Gold Deity Coin Necklace.png",
+      "category": "Coin Chain",
+      "title": "Ornate Gold Deity Coin Necklace",
+      "reference": "ST-COINC-002",
+      "image": "optimized/Coin%20Chain/Ornate%20Gold%20Deity%20Coin%20Necklace.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/1ac66084-bb15-49f0-b289-01f1503d2f81.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 001",
+      "reference": "ST-DOLLA-001",
+      "image": "optimized/Dollar/1ac66084-bb15-49f0-b289-01f1503d2f81.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/21781d66-bd23-4f8b-b38f-8dfc2cd91093.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 002",
+      "reference": "ST-DOLLA-002",
+      "image": "optimized/Dollar/21781d66-bd23-4f8b-b38f-8dfc2cd91093.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/2ae95091-1094-4bbd-b196-c90822baa740.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 003",
+      "reference": "ST-DOLLA-003",
+      "image": "optimized/Dollar/2ae95091-1094-4bbd-b196-c90822baa740.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/3ac974a3-19c0-4e27-94e9-26cdd4dd7c35.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 004",
+      "reference": "ST-DOLLA-004",
+      "image": "optimized/Dollar/3ac974a3-19c0-4e27-94e9-26cdd4dd7c35.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/5bc3d44f-bc28-4e7c-b24e-07621dbed690.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 005",
+      "reference": "ST-DOLLA-005",
+      "image": "optimized/Dollar/5bc3d44f-bc28-4e7c-b24e-07621dbed690.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/68fee244-4405-4145-8022-c010cf358287.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 006",
+      "reference": "ST-DOLLA-006",
+      "image": "optimized/Dollar/68fee244-4405-4145-8022-c010cf358287.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/6a0fdd48-5f83-4989-8f24-84f4e2a24999.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 007",
+      "reference": "ST-DOLLA-007",
+      "image": "optimized/Dollar/6a0fdd48-5f83-4989-8f24-84f4e2a24999.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/808144a9-a4f1-4143-a90b-4e8314f72431.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 008",
+      "reference": "ST-DOLLA-008",
+      "image": "optimized/Dollar/808144a9-a4f1-4143-a90b-4e8314f72431.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/828c075c-74d1-48a2-87ba-d049fed872e3.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 009",
+      "reference": "ST-DOLLA-009",
+      "image": "optimized/Dollar/828c075c-74d1-48a2-87ba-d049fed872e3.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/871f2f68-980c-4083-93ab-72b71e3a046e.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 010",
+      "reference": "ST-DOLLA-010",
+      "image": "optimized/Dollar/871f2f68-980c-4083-93ab-72b71e3a046e.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/8c8fceed-8fc3-4604-a5d3-b5eebc79e5c5.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 011",
+      "reference": "ST-DOLLA-011",
+      "image": "optimized/Dollar/8c8fceed-8fc3-4604-a5d3-b5eebc79e5c5.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/9dd6b780-d629-4e55-92ac-8cf79204181e.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 012",
+      "reference": "ST-DOLLA-012",
+      "image": "optimized/Dollar/9dd6b780-d629-4e55-92ac-8cf79204181e.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/a56404a5-b990-4c89-9526-8651c095ae83.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 013",
+      "reference": "ST-DOLLA-013",
+      "image": "optimized/Dollar/a56404a5-b990-4c89-9526-8651c095ae83.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/ad2afd40-4a3a-48f1-b152-faf879da822a.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 014",
+      "reference": "ST-DOLLA-014",
+      "image": "optimized/Dollar/ad2afd40-4a3a-48f1-b152-faf879da822a.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/b811f8a2-566e-477e-a059-82ba26801d50.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 015",
+      "reference": "ST-DOLLA-015",
+      "image": "optimized/Dollar/b811f8a2-566e-477e-a059-82ba26801d50.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/b94576f8-e9e5-4217-9602-d2b3a9dd6b21.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 016",
+      "reference": "ST-DOLLA-016",
+      "image": "optimized/Dollar/b94576f8-e9e5-4217-9602-d2b3a9dd6b21.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/bc424132-02cf-4b9d-951b-4d581c0ac284.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 017",
+      "reference": "ST-DOLLA-017",
+      "image": "optimized/Dollar/bc424132-02cf-4b9d-951b-4d581c0ac284.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/c88e69f2-71f6-4092-ba01-b9928993f473.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 018",
+      "reference": "ST-DOLLA-018",
+      "image": "optimized/Dollar/c88e69f2-71f6-4092-ba01-b9928993f473.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/ceea8233-5a78-4143-a7a6-19d333204ad1.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 019",
+      "reference": "ST-DOLLA-019",
+      "image": "optimized/Dollar/ceea8233-5a78-4143-a7a6-19d333204ad1.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/cff31412-46c4-4dc3-9eed-678eaec8ec19.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 020",
+      "reference": "ST-DOLLA-020",
+      "image": "optimized/Dollar/cff31412-46c4-4dc3-9eed-678eaec8ec19.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/DFB.png",
+      "category": "Dollar",
+      "title": "DFB",
+      "reference": "ST-DOLLA-021",
+      "image": "optimized/Dollar/DFB.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/e4a43dc3-5118-4096-964a-f20891b5a008.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 022",
+      "reference": "ST-DOLLA-022",
+      "image": "optimized/Dollar/e4a43dc3-5118-4096-964a-f20891b5a008.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/e7914664-8b77-4479-a961-bd982ee7dc5e.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 023",
+      "reference": "ST-DOLLA-023",
+      "image": "optimized/Dollar/e7914664-8b77-4479-a961-bd982ee7dc5e.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/e9dcbe50-470c-4127-a5f7-07f1fe0c07bf.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 024",
+      "reference": "ST-DOLLA-024",
+      "image": "optimized/Dollar/e9dcbe50-470c-4127-a5f7-07f1fe0c07bf.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/f7c009a9-8c32-4b03-b273-952877c7f217.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 025",
+      "reference": "ST-DOLLA-025",
+      "image": "optimized/Dollar/f7c009a9-8c32-4b03-b273-952877c7f217.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/f96f859e-55de-4e0c-af5e-261e215d0b67.webp",
+      "category": "Dollar",
+      "title": "Dollar Design 026",
+      "reference": "ST-DOLLA-026",
+      "image": "optimized/Dollar/f96f859e-55de-4e0c-af5e-261e215d0b67.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_259xrq259xrq259x.png",
+      "category": "Dollar",
+      "title": "Dollar Design 027",
+      "reference": "ST-DOLLA-027",
+      "image": "optimized/Dollar/Gemini_Generated_Image_259xrq259xrq259x.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_265lyp265lyp265l.png",
+      "category": "Dollar",
+      "title": "Dollar Design 028",
+      "reference": "ST-DOLLA-028",
+      "image": "optimized/Dollar/Gemini_Generated_Image_265lyp265lyp265l.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_2p7lbh2p7lbh2p7l.png",
+      "category": "Dollar",
+      "title": "Dollar Design 029",
+      "reference": "ST-DOLLA-029",
+      "image": "optimized/Dollar/Gemini_Generated_Image_2p7lbh2p7lbh2p7l.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_2qh4r22qh4r22qh4.png",
+      "category": "Dollar",
+      "title": "Dollar Design 030",
+      "reference": "ST-DOLLA-030",
+      "image": "optimized/Dollar/Gemini_Generated_Image_2qh4r22qh4r22qh4.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_3k6gbv3k6gbv3k6g.png",
+      "category": "Dollar",
+      "title": "Dollar Design 031",
+      "reference": "ST-DOLLA-031",
+      "image": "optimized/Dollar/Gemini_Generated_Image_3k6gbv3k6gbv3k6g.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_44052n44052n4405.png",
+      "category": "Dollar",
+      "title": "Dollar Design 032",
+      "reference": "ST-DOLLA-032",
+      "image": "optimized/Dollar/Gemini_Generated_Image_44052n44052n4405.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_4f528y4f528y4f52.png",
+      "category": "Dollar",
+      "title": "Dollar Design 033",
+      "reference": "ST-DOLLA-033",
+      "image": "optimized/Dollar/Gemini_Generated_Image_4f528y4f528y4f52.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_53us6j53us6j53us.png",
+      "category": "Dollar",
+      "title": "Dollar Design 034",
+      "reference": "ST-DOLLA-034",
+      "image": "optimized/Dollar/Gemini_Generated_Image_53us6j53us6j53us.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_55sdk55sdk55sdk5.png",
+      "category": "Dollar",
+      "title": "Dollar Design 035",
+      "reference": "ST-DOLLA-035",
+      "image": "optimized/Dollar/Gemini_Generated_Image_55sdk55sdk55sdk5.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_6xm6hc6xm6hc6xm6.png",
+      "category": "Dollar",
+      "title": "Dollar Design 036",
+      "reference": "ST-DOLLA-036",
+      "image": "optimized/Dollar/Gemini_Generated_Image_6xm6hc6xm6hc6xm6.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_72n3z472n3z472n3.png",
+      "category": "Dollar",
+      "title": "Dollar Design 037",
+      "reference": "ST-DOLLA-037",
+      "image": "optimized/Dollar/Gemini_Generated_Image_72n3z472n3z472n3.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_7ao3ew7ao3ew7ao3.png",
+      "category": "Dollar",
+      "title": "Dollar Design 038",
+      "reference": "ST-DOLLA-038",
+      "image": "optimized/Dollar/Gemini_Generated_Image_7ao3ew7ao3ew7ao3.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_7h5tx77h5tx77h5t.png",
+      "category": "Dollar",
+      "title": "Dollar Design 039",
+      "reference": "ST-DOLLA-039",
+      "image": "optimized/Dollar/Gemini_Generated_Image_7h5tx77h5tx77h5t.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_8bsj0m8bsj0m8bsj.png",
+      "category": "Dollar",
+      "title": "Dollar Design 040",
+      "reference": "ST-DOLLA-040",
+      "image": "optimized/Dollar/Gemini_Generated_Image_8bsj0m8bsj0m8bsj.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_8otsuh8otsuh8ots.png",
+      "category": "Dollar",
+      "title": "Dollar Design 041",
+      "reference": "ST-DOLLA-041",
+      "image": "optimized/Dollar/Gemini_Generated_Image_8otsuh8otsuh8ots.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_92d8sy92d8sy92d8.png",
+      "category": "Dollar",
+      "title": "Dollar Design 042",
+      "reference": "ST-DOLLA-042",
+      "image": "optimized/Dollar/Gemini_Generated_Image_92d8sy92d8sy92d8.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_avv383avv383avv3.png",
+      "category": "Dollar",
+      "title": "Dollar Design 043",
+      "reference": "ST-DOLLA-043",
+      "image": "optimized/Dollar/Gemini_Generated_Image_avv383avv383avv3.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_bwiq8vbwiq8vbwiq.png",
+      "category": "Dollar",
+      "title": "Dollar Design 044",
+      "reference": "ST-DOLLA-044",
+      "image": "optimized/Dollar/Gemini_Generated_Image_bwiq8vbwiq8vbwiq.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_c1r6y2c1r6y2c1r6.png",
+      "category": "Dollar",
+      "title": "Dollar Design 045",
+      "reference": "ST-DOLLA-045",
+      "image": "optimized/Dollar/Gemini_Generated_Image_c1r6y2c1r6y2c1r6.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_c9hhgqc9hhgqc9hh.png",
+      "category": "Dollar",
+      "title": "Dollar Design 046",
+      "reference": "ST-DOLLA-046",
+      "image": "optimized/Dollar/Gemini_Generated_Image_c9hhgqc9hhgqc9hh.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_ccuq82ccuq82ccuq.png",
+      "category": "Dollar",
+      "title": "Dollar Design 047",
+      "reference": "ST-DOLLA-047",
+      "image": "optimized/Dollar/Gemini_Generated_Image_ccuq82ccuq82ccuq.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_cdbxn3cdbxn3cdbx.png",
+      "category": "Dollar",
+      "title": "Dollar Design 048",
+      "reference": "ST-DOLLA-048",
+      "image": "optimized/Dollar/Gemini_Generated_Image_cdbxn3cdbxn3cdbx.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_dyxlbsdyxlbsdyxl.png",
+      "category": "Dollar",
+      "title": "Dollar Design 049",
+      "reference": "ST-DOLLA-049",
+      "image": "optimized/Dollar/Gemini_Generated_Image_dyxlbsdyxlbsdyxl.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_e6kctge6kctge6kc.png",
+      "category": "Dollar",
+      "title": "Dollar Design 050",
+      "reference": "ST-DOLLA-050",
+      "image": "optimized/Dollar/Gemini_Generated_Image_e6kctge6kctge6kc.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_g3snctg3snctg3sn.png",
+      "category": "Dollar",
+      "title": "Dollar Design 051",
+      "reference": "ST-DOLLA-051",
+      "image": "optimized/Dollar/Gemini_Generated_Image_g3snctg3snctg3sn.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_g5rc8gg5rc8gg5rc.png",
+      "category": "Dollar",
+      "title": "Dollar Design 052",
+      "reference": "ST-DOLLA-052",
+      "image": "optimized/Dollar/Gemini_Generated_Image_g5rc8gg5rc8gg5rc.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_gq8lkdgq8lkdgq8l.png",
+      "category": "Dollar",
+      "title": "Dollar Design 053",
+      "reference": "ST-DOLLA-053",
+      "image": "optimized/Dollar/Gemini_Generated_Image_gq8lkdgq8lkdgq8l.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_hbverrhbverrhbve.png",
+      "category": "Dollar",
+      "title": "Dollar Design 054",
+      "reference": "ST-DOLLA-054",
+      "image": "optimized/Dollar/Gemini_Generated_Image_hbverrhbverrhbve.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_hirfsghirfsghirf.png",
+      "category": "Dollar",
+      "title": "Dollar Design 055",
+      "reference": "ST-DOLLA-055",
+      "image": "optimized/Dollar/Gemini_Generated_Image_hirfsghirfsghirf.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_ivgqwrivgqwrivgq.png",
+      "category": "Dollar",
+      "title": "Dollar Design 056",
+      "reference": "ST-DOLLA-056",
+      "image": "optimized/Dollar/Gemini_Generated_Image_ivgqwrivgqwrivgq.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_jhzx4zjhzx4zjhzx.png",
+      "category": "Dollar",
+      "title": "Dollar Design 057",
+      "reference": "ST-DOLLA-057",
+      "image": "optimized/Dollar/Gemini_Generated_Image_jhzx4zjhzx4zjhzx.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_jmjuctjmjuctjmju.png",
+      "category": "Dollar",
+      "title": "Dollar Design 058",
+      "reference": "ST-DOLLA-058",
+      "image": "optimized/Dollar/Gemini_Generated_Image_jmjuctjmjuctjmju.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_l0qg51l0qg51l0qg.png",
+      "category": "Dollar",
+      "title": "Dollar Design 059",
+      "reference": "ST-DOLLA-059",
+      "image": "optimized/Dollar/Gemini_Generated_Image_l0qg51l0qg51l0qg.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_lzyl12lzyl12lzyl.png",
+      "category": "Dollar",
+      "title": "Dollar Design 060",
+      "reference": "ST-DOLLA-060",
+      "image": "optimized/Dollar/Gemini_Generated_Image_lzyl12lzyl12lzyl.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_n00pt6n00pt6n00p.png",
+      "category": "Dollar",
+      "title": "Dollar Design 061",
+      "reference": "ST-DOLLA-061",
+      "image": "optimized/Dollar/Gemini_Generated_Image_n00pt6n00pt6n00p.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_pw00g4pw00g4pw00.png",
+      "category": "Dollar",
+      "title": "Dollar Design 062",
+      "reference": "ST-DOLLA-062",
+      "image": "optimized/Dollar/Gemini_Generated_Image_pw00g4pw00g4pw00.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_rdk0m0rdk0m0rdk0.png",
+      "category": "Dollar",
+      "title": "Dollar Design 063",
+      "reference": "ST-DOLLA-063",
+      "image": "optimized/Dollar/Gemini_Generated_Image_rdk0m0rdk0m0rdk0.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_rrg550rrg550rrg5.png",
+      "category": "Dollar",
+      "title": "Dollar Design 064",
+      "reference": "ST-DOLLA-064",
+      "image": "optimized/Dollar/Gemini_Generated_Image_rrg550rrg550rrg5.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_std9yqstd9yqstd9.png",
+      "category": "Dollar",
+      "title": "Dollar Design 065",
+      "reference": "ST-DOLLA-065",
+      "image": "optimized/Dollar/Gemini_Generated_Image_std9yqstd9yqstd9.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_v659sev659sev659.png",
+      "category": "Dollar",
+      "title": "Dollar Design 066",
+      "reference": "ST-DOLLA-066",
+      "image": "optimized/Dollar/Gemini_Generated_Image_v659sev659sev659.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_vqtxinvqtxinvqtx.png",
+      "category": "Dollar",
+      "title": "Dollar Design 067",
+      "reference": "ST-DOLLA-067",
+      "image": "optimized/Dollar/Gemini_Generated_Image_vqtxinvqtxinvqtx.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_x295vox295vox295.png",
+      "category": "Dollar",
+      "title": "Dollar Design 068",
+      "reference": "ST-DOLLA-068",
+      "image": "optimized/Dollar/Gemini_Generated_Image_x295vox295vox295.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_yjwmunyjwmunyjwm.png",
+      "category": "Dollar",
+      "title": "Dollar Design 069",
+      "reference": "ST-DOLLA-069",
+      "image": "optimized/Dollar/Gemini_Generated_Image_yjwmunyjwmunyjwm.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Gemini_Generated_Image_zartyrzartyrzart.png",
+      "category": "Dollar",
+      "title": "Dollar Design 070",
+      "reference": "ST-DOLLA-070",
+      "image": "optimized/Dollar/Gemini_Generated_Image_zartyrzartyrzart.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Jeweled Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Jeweled Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-071",
+      "image": "optimized/Dollar/Jeweled%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Jeweled Magenta Spiral Brooch on Velvet.png",
+      "category": "Dollar",
+      "title": "Jeweled Magenta Spiral Brooch on Velvet",
+      "reference": "ST-DOLLA-072",
+      "image": "optimized/Dollar/Jeweled%20Magenta%20Spiral%20Brooch%20on%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/LKNGFB.png",
+      "category": "Dollar",
+      "title": "LKNGFB",
+      "reference": "ST-DOLLA-073",
+      "image": "optimized/Dollar/LKNGFB.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Opulent Jeweled Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Opulent Jeweled Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-074",
+      "image": "optimized/Dollar/Opulent%20Jeweled%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Blue and Gold Floral Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Blue and Gold Floral Pendant",
+      "reference": "ST-DOLLA-075",
+      "image": "optimized/Dollar/Ornate%20Blue%20and%20Gold%20Floral%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Emerald and Magenta Peacock Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Emerald and Magenta Peacock Pendant",
+      "reference": "ST-DOLLA-076",
+      "image": "optimized/Dollar/Ornate%20Emerald%20and%20Magenta%20Peacock%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Emerald and Ruby Brooch on Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Emerald and Ruby Brooch on Velvet",
+      "reference": "ST-DOLLA-077",
+      "image": "optimized/Dollar/Ornate%20Emerald%20and%20Ruby%20Brooch%20on%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Emerald and Ruby Gold Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Emerald and Ruby Gold Pendant",
+      "reference": "ST-DOLLA-078",
+      "image": "optimized/Dollar/Ornate%20Emerald%20and%20Ruby%20Gold%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gemstone Gold Temple Jewelry on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gemstone Gold Temple Jewelry on Red Velvet",
+      "reference": "ST-DOLLA-079",
+      "image": "optimized/Dollar/Ornate%20Gemstone%20Gold%20Temple%20Jewelry%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gemstone Mandala Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Gemstone Mandala Pendant",
+      "reference": "ST-DOLLA-080",
+      "image": "optimized/Dollar/Ornate%20Gemstone%20Mandala%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gemstone Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gemstone Pendant on Red Velvet",
+      "reference": "ST-DOLLA-081",
+      "image": "optimized/Dollar/Ornate%20Gemstone%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold and Gemstone Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Gold and Gemstone Pendant",
+      "reference": "ST-DOLLA-082",
+      "image": "optimized/Dollar/Ornate%20Gold%20and%20Gemstone%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold and Ruby Filigree Brooch.png",
+      "category": "Dollar",
+      "title": "Ornate Gold and Ruby Filigree Brooch",
+      "reference": "ST-DOLLA-083",
+      "image": "optimized/Dollar/Ornate%20Gold%20and%20Ruby%20Filigree%20Brooch.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Deity Brooches on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Deity Brooches on Red Velvet",
+      "reference": "ST-DOLLA-084",
+      "image": "optimized/Dollar/Ornate%20Gold%20Deity%20Brooches%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Peacock Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Peacock Pendant on Red Velvet",
+      "reference": "ST-DOLLA-085",
+      "image": "optimized/Dollar/Ornate%20Gold%20Peacock%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-086",
+      "image": "optimized/Dollar/Ornate%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Pink Emerald Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Pink Emerald Pendant on Red Velvet",
+      "reference": "ST-DOLLA-087",
+      "image": "optimized/Dollar/Ornate%20Gold%20Pink%20Emerald%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Ruby Spiral Pendant (1).png",
+      "category": "Dollar",
+      "title": "Ornate Gold Ruby Spiral Pendant",
+      "reference": "ST-DOLLA-088",
+      "image": "optimized/Dollar/Ornate%20Gold%20Ruby%20Spiral%20Pendant%20%281%29.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Ruby Spiral Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Ruby Spiral Pendant",
+      "reference": "ST-DOLLA-089",
+      "image": "optimized/Dollar/Ornate%20Gold%20Ruby%20Spiral%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Gold Spiral Gemstone Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Gold Spiral Gemstone Pendant",
+      "reference": "ST-DOLLA-090",
+      "image": "optimized/Dollar/Ornate%20Gold%20Spiral%20Gemstone%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Green-Stone Spiral Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Green-Stone Spiral Pendant on Red Velvet",
+      "reference": "ST-DOLLA-091",
+      "image": "optimized/Dollar/Ornate%20Green-Stone%20Spiral%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Jewel Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Jewel Pendant on Red Velvet",
+      "reference": "ST-DOLLA-092",
+      "image": "optimized/Dollar/Ornate%20Jewel%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Jeweled Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Jeweled Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-093",
+      "image": "optimized/Dollar/Ornate%20Jeweled%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Jeweled Peacock Brooch on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Jeweled Peacock Brooch on Red Velvet",
+      "reference": "ST-DOLLA-094",
+      "image": "optimized/Dollar/Ornate%20Jeweled%20Peacock%20Brooch%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Jeweled Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Jeweled Pendant on Red Velvet",
+      "reference": "ST-DOLLA-095",
+      "image": "optimized/Dollar/Ornate%20Jeweled%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Multicolor Gemstone Brooch on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Multicolor Gemstone Brooch on Red Velvet",
+      "reference": "ST-DOLLA-096",
+      "image": "optimized/Dollar/Ornate%20Multicolor%20Gemstone%20Brooch%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Multicolor Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Multicolor Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-097",
+      "image": "optimized/Dollar/Ornate%20Multicolor%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Peacock Jeweled Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Peacock Jeweled Pendant on Red Velvet",
+      "reference": "ST-DOLLA-098",
+      "image": "optimized/Dollar/Ornate%20Peacock%20Jeweled%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby and Diamond Gold Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby and Diamond Gold Pendant",
+      "reference": "ST-DOLLA-099",
+      "image": "optimized/Dollar/Ornate%20Ruby%20and%20Diamond%20Gold%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby and Diamond Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby and Diamond Pendant on Red Velvet",
+      "reference": "ST-DOLLA-100",
+      "image": "optimized/Dollar/Ornate%20Ruby%20and%20Diamond%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby and Diamond Pendant on Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby and Diamond Pendant on Velvet",
+      "reference": "ST-DOLLA-101",
+      "image": "optimized/Dollar/Ornate%20Ruby%20and%20Diamond%20Pendant%20on%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby and Emerald Angel Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby and Emerald Angel Pendant",
+      "reference": "ST-DOLLA-102",
+      "image": "optimized/Dollar/Ornate%20Ruby%20and%20Emerald%20Angel%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby and Emerald Gold Pendant.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby and Emerald Gold Pendant",
+      "reference": "ST-DOLLA-103",
+      "image": "optimized/Dollar/Ornate%20Ruby%20and%20Emerald%20Gold%20Pendant.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Ruby Tamil Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Ruby Tamil Pendant on Red Velvet",
+      "reference": "ST-DOLLA-104",
+      "image": "optimized/Dollar/Ornate%20Ruby%20Tamil%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Sapphire Gold Pendant on Red Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Sapphire Gold Pendant on Red Velvet",
+      "reference": "ST-DOLLA-105",
+      "image": "optimized/Dollar/Ornate%20Sapphire%20Gold%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Dollar/Ornate Tri-Color Gemstone Jewelry on Velvet.png",
+      "category": "Dollar",
+      "title": "Ornate Tri-Color Gemstone Jewelry on Velvet",
+      "reference": "ST-DOLLA-106",
+      "image": "optimized/Dollar/Ornate%20Tri-Color%20Gemstone%20Jewelry%20on%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Gemini_Generated_Image_efl8nwefl8nwefl8.png",
+      "category": "Harram",
+      "title": "Harram Design 001",
+      "reference": "ST-HARRA-001",
+      "image": "optimized/Harram/Gemini_Generated_Image_efl8nwefl8nwefl8.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Gemini_Generated_Image_ep9tqhep9tqhep9t.png",
+      "category": "Harram",
+      "title": "Harram Design 002",
+      "reference": "ST-HARRA-002",
+      "image": "optimized/Harram/Gemini_Generated_Image_ep9tqhep9tqhep9t.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Gemini_Generated_Image_hl5fnmhl5fnmhl5f.png",
+      "category": "Harram",
+      "title": "Harram Design 003",
+      "reference": "ST-HARRA-003",
+      "image": "optimized/Harram/Gemini_Generated_Image_hl5fnmhl5fnmhl5f.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Gemini_Generated_Image_i7e3jli7e3jli7e3.png",
+      "category": "Harram",
+      "title": "Harram Design 004",
+      "reference": "ST-HARRA-004",
+      "image": "optimized/Harram/Gemini_Generated_Image_i7e3jli7e3jli7e3.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Gemini_Generated_Image_ol7t7vol7t7vol7t.png",
+      "category": "Harram",
+      "title": "Harram Design 005",
+      "reference": "ST-HARRA-005",
+      "image": "optimized/Harram/Gemini_Generated_Image_ol7t7vol7t7vol7t.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Ornate Gold Deity Necklace on Red Velvet.png",
+      "category": "Harram",
+      "title": "Ornate Gold Deity Necklace on Red Velvet",
+      "reference": "ST-HARRA-006",
+      "image": "optimized/Harram/Ornate%20Gold%20Deity%20Necklace%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Harram/Ornate Ruby Emerald Jewelry on Red Velvet.png",
+      "category": "Harram",
+      "title": "Ornate Ruby Emerald Jewelry on Red Velvet",
+      "reference": "ST-HARRA-007",
+      "image": "optimized/Harram/Ornate%20Ruby%20Emerald%20Jewelry%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kai Vangi/Gemini_Generated_Image_c91aefc91aefc91a.png",
+      "category": "Kai Vangi",
+      "title": "Kai Vangi Design 001",
+      "reference": "ST-KAIVA-001",
+      "image": "optimized/Kai%20Vangi/Gemini_Generated_Image_c91aefc91aefc91a.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/Gemini_Generated_Image_kcrum8kcrum8kcru.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 001",
+      "reference": "ST-KALIN-001",
+      "image": "optimized/kalinga%20thurai/Gemini_Generated_Image_kcrum8kcrum8kcru.webp"
+    },
+    {
+      "id": "GOD JEWELL/KANDA BARANAM/Gemini_Generated_Image_6m4i1i6m4i1i6m4i.png",
+      "category": "KANDA BARANAM",
+      "title": "KANDA BARANAM Design 001",
+      "reference": "ST-KANDA-001",
+      "image": "optimized/KANDA%20BARANAM/Gemini_Generated_Image_6m4i1i6m4i1i6m4i.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_2menk02menk02men.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 001",
+      "reference": "ST-KARNA-001",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_2menk02menk02men.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_9xyn8q9xyn8q9xyn.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 002",
+      "reference": "ST-KARNA-002",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_9xyn8q9xyn8q9xyn.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_b892fob892fob892.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 003",
+      "reference": "ST-KARNA-003",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_b892fob892fob892.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_dbg5gqdbg5gqdbg5.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 004",
+      "reference": "ST-KARNA-004",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_dbg5gqdbg5gqdbg5.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_ge4viuge4viuge4v.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 005",
+      "reference": "ST-KARNA-005",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_ge4viuge4viuge4v.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_l0nzbzl0nzbzl0nz.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 006",
+      "reference": "ST-KARNA-006",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_l0nzbzl0nzbzl0nz.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Gemini_Generated_Image_rw6w9orw6w9orw6w.png",
+      "category": "Karnapathiram",
+      "title": "Karnapathiram Design 007",
+      "reference": "ST-KARNA-007",
+      "image": "optimized/Karnapathiram/Gemini_Generated_Image_rw6w9orw6w9orw6w.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Ornate Gold Jewelry on Red Velvet.png",
+      "category": "Karnapathiram",
+      "title": "Ornate Gold Jewelry on Red Velvet",
+      "reference": "ST-KARNA-008",
+      "image": "optimized/Karnapathiram/Ornate%20Gold%20Jewelry%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Karnapathiram/Symmetrical Gold Filigree Jewelry on Red Velvet.png",
+      "category": "Karnapathiram",
+      "title": "Symmetrical Gold Filigree Jewelry on Red Velvet",
+      "reference": "ST-KARNA-009",
+      "image": "optimized/Karnapathiram/Symmetrical%20Gold%20Filigree%20Jewelry%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Gemini_Generated_Image_ckwcntckwcntckwc.png",
+      "category": "Kireedam",
+      "title": "Kireedam Design 001",
+      "reference": "ST-KIREE-001",
+      "image": "optimized/Kireedam/Gemini_Generated_Image_ckwcntckwcntckwc.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Gemini_Generated_Image_fi3qxufi3qxufi3q.png",
+      "category": "Kireedam",
+      "title": "Kireedam Design 002",
+      "reference": "ST-KIREE-002",
+      "image": "optimized/Kireedam/Gemini_Generated_Image_fi3qxufi3qxufi3q.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Gemini_Generated_Image_i88q5si88q5si88q.png",
+      "category": "Kireedam",
+      "title": "Kireedam Design 003",
+      "reference": "ST-KIREE-003",
+      "image": "optimized/Kireedam/Gemini_Generated_Image_i88q5si88q5si88q.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Gemini_Generated_Image_xtm6hvxtm6hvxtm6.png",
+      "category": "Kireedam",
+      "title": "Kireedam Design 004",
+      "reference": "ST-KIREE-004",
+      "image": "optimized/Kireedam/Gemini_Generated_Image_xtm6hvxtm6hvxtm6.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Gold Headpiece on Red Velvet.png",
+      "category": "Kireedam",
+      "title": "Ornate Gold Headpiece on Red Velvet",
+      "reference": "ST-KIREE-005",
+      "image": "optimized/Kireedam/Ornate%20Gold%20Headpiece%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Gold Temple Pendant on Red Velvet.png",
+      "category": "Kireedam",
+      "title": "Ornate Gold Temple Pendant on Red Velvet",
+      "reference": "ST-KIREE-006",
+      "image": "optimized/Kireedam/Ornate%20Gold%20Temple%20Pendant%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Golden Bell on Red Velvet.png",
+      "category": "Kireedam",
+      "title": "Ornate Golden Bell on Red Velvet",
+      "reference": "ST-KIREE-007",
+      "image": "optimized/Kireedam/Ornate%20Golden%20Bell%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Golden Curved Ceremonial Ornament.png",
+      "category": "Kireedam",
+      "title": "Ornate Golden Curved Ceremonial Ornament",
+      "reference": "ST-KIREE-008",
+      "image": "optimized/Kireedam/Ornate%20Golden%20Curved%20Ceremonial%20Ornament.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Golden Temple Crown on Red Velvet.png",
+      "category": "Kireedam",
+      "title": "Ornate Golden Temple Crown on Red Velvet",
+      "reference": "ST-KIREE-009",
+      "image": "optimized/Kireedam/Ornate%20Golden%20Temple%20Crown%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Kireedam/Ornate Ruby-Studded Gold Jar on Velvet.png",
+      "category": "Kireedam",
+      "title": "Ornate Ruby-Studded Gold Jar on Velvet",
+      "reference": "ST-KIREE-010",
+      "image": "optimized/Kireedam/Ornate%20Ruby-Studded%20Gold%20Jar%20on%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/Mukuthi/Gemini_Generated_Image_5zmo4s5zmo4s5zmo.png",
+      "category": "Mukuthi",
+      "title": "Mukuthi Design 001",
+      "reference": "ST-MUKUT-001",
+      "image": "optimized/Mukuthi/Gemini_Generated_Image_5zmo4s5zmo4s5zmo.webp"
+    },
+    {
+      "id": "GOD JEWELL/Mukuthi/Gemini_Generated_Image_82vx7282vx7282vx.png",
+      "category": "Mukuthi",
+      "title": "Mukuthi Design 002",
+      "reference": "ST-MUKUT-002",
+      "image": "optimized/Mukuthi/Gemini_Generated_Image_82vx7282vx7282vx.webp"
+    },
+    {
+      "id": "GOD JEWELL/Mukuthi/Gemini_Generated_Image_85g4xy85g4xy85g4.png",
+      "category": "Mukuthi",
+      "title": "Mukuthi Design 003",
+      "reference": "ST-MUKUT-003",
+      "image": "optimized/Mukuthi/Gemini_Generated_Image_85g4xy85g4xy85g4.webp"
+    },
+    {
+      "id": "GOD JEWELL/Mukuthi/Gemini_Generated_Image_j2xfcfj2xfcfj2xf.png",
+      "category": "Mukuthi",
+      "title": "Mukuthi Design 004",
+      "reference": "ST-MUKUT-004",
+      "image": "optimized/Mukuthi/Gemini_Generated_Image_j2xfcfj2xfcfj2xf.webp"
+    },
+    {
+      "id": "GOD JEWELL/Mukuthi/Gemini_Generated_Image_w8pzwuw8pzwuw8pz.png",
+      "category": "Mukuthi",
+      "title": "Mukuthi Design 005",
+      "reference": "ST-MUKUT-005",
+      "image": "optimized/Mukuthi/Gemini_Generated_Image_w8pzwuw8pzwuw8pz.webp"
+    },
+    {
+      "id": "GOD JEWELL/Naamam/trident_pendant_no_watermark.png",
+      "category": "Naamam",
+      "title": "trident pendant no watermark",
+      "reference": "ST-NAAMA-001",
+      "image": "optimized/Naamam/trident_pendant_no_watermark.webp"
+    },
+    {
+      "id": "GOD JEWELL/Natarajar/Gemini_Generated_Image_foyn4zfoyn4zfoyn.png",
+      "category": "Natarajar",
+      "title": "Natarajar Design 001",
+      "reference": "ST-NATAR-001",
+      "image": "optimized/Natarajar/Gemini_Generated_Image_foyn4zfoyn4zfoyn.webp"
+    },
+    {
+      "id": "GOD JEWELL/Nethi Pattai/Gemini_Generated_Image_7m8txf7m8txf7m8t.png",
+      "category": "Nethi Pattai",
+      "title": "Nethi Pattai Design 001",
+      "reference": "ST-NETHI-001",
+      "image": "optimized/Nethi%20Pattai/Gemini_Generated_Image_7m8txf7m8txf7m8t.webp"
+    },
+    {
+      "id": "GOD JEWELL/Perumal Kai/Ornate Gemstone Hamsa on Red Velvet.png",
+      "category": "Perumal Kai",
+      "title": "Ornate Gemstone Hamsa on Red Velvet",
+      "reference": "ST-PERUM-001",
+      "image": "optimized/Perumal%20Kai/Ornate%20Gemstone%20Hamsa%20on%20Red%20Velvet.webp"
+    },
+    {
+      "id": "GOD JEWELL/SANGU SAKARAM/Gemini_Generated_Image_y0evlwy0evlwy0ev.png",
+      "category": "SANGU SAKARAM",
+      "title": "SANGU SAKARAM Design 001",
+      "reference": "ST-SANGU-001",
+      "image": "optimized/SANGU%20SAKARAM/Gemini_Generated_Image_y0evlwy0evlwy0ev.webp"
+    },
+    {
+      "id": "GOD JEWELL/Thiri Soolam/Gemini_Generated_Image_3hd7m93hd7m93hd7.png",
+      "category": "Thiri Soolam",
+      "title": "Thiri Soolam Design 001",
+      "reference": "ST-THIRI-001",
+      "image": "optimized/Thiri%20Soolam/Gemini_Generated_Image_3hd7m93hd7m93hd7.webp"
+    },
+    {
+      "id": "GOD JEWELL/Vel/Ornate Golden Jeweled Scepter on Red Velvet.png",
+      "category": "Vel",
+      "title": "Ornate Golden Jeweled Scepter on Red Velvet",
+      "reference": "ST-VEL-001",
+      "image": "optimized/Vel/Ornate%20Golden%20Jeweled%20Scepter%20on%20Red%20Velvet.webp"
+    }
+  ]
+}
