@@ -1,11 +1,11 @@
 {
-  "productCount": 149,
+  "productCount": 157,
   "categories": {
     "Coin Chain": 2,
-    "Dollar": 106,
+    "Dollar": 107,
     "Harram": 7,
-    "Kai Vangi": 1,
-    "kalinga thurai": 1,
+    "Kai Vangi": 2,
+    "kalinga thurai": 7,
     "KANDA BARANAM": 1,
     "Karnapathiram": 9,
     "Kireedam": 10,
@@ -776,6 +776,13 @@
       "image": "optimized/Dollar/Ornate%20Tri-Color%20Gemstone%20Jewelry%20on%20Velvet.webp"
     },
     {
+      "id": "GOD JEWELL/Dollar/Dollar 107.png",
+      "category": "Dollar",
+      "title": "Dollar Design 107",
+      "reference": "ST-DOLLA-107",
+      "image": "optimized/Dollar/Dollar%20107.webp"
+    },
+    {
       "id": "GOD JEWELL/Harram/Gemini_Generated_Image_efl8nwefl8nwefl8.png",
       "category": "Harram",
       "title": "Harram Design 001",
@@ -832,11 +839,60 @@
       "image": "optimized/Kai%20Vangi/Gemini_Generated_Image_c91aefc91aefc91a.webp"
     },
     {
+      "id": "GOD JEWELL/Kai Vangi/Kai Vangi 2.png",
+      "category": "Kai Vangi",
+      "title": "Kai Vangi Design 002",
+      "reference": "ST-KAIVA-002",
+      "image": "optimized/Kai%20Vangi/Kai%20Vangi%202.webp"
+    },
+    {
       "id": "GOD JEWELL/kalinga thurai/Gemini_Generated_Image_kcrum8kcrum8kcru.png",
       "category": "kalinga thurai",
       "title": "kalinga thurai Design 001",
       "reference": "ST-KALIN-001",
       "image": "optimized/kalinga%20thurai/Gemini_Generated_Image_kcrum8kcrum8kcru.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 2.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 002",
+      "reference": "ST-KALIN-002",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%202.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 3.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 003",
+      "reference": "ST-KALIN-003",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%203.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 4.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 004",
+      "reference": "ST-KALIN-004",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%204.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 5.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 005",
+      "reference": "ST-KALIN-005",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%205.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 6.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 006",
+      "reference": "ST-KALIN-006",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%206.webp"
+    },
+    {
+      "id": "GOD JEWELL/kalinga thurai/kalinga thurai 7.png",
+      "category": "kalinga thurai",
+      "title": "kalinga thurai Design 007",
+      "reference": "ST-KALIN-007",
+      "image": "optimized/kalinga%20thurai/kalinga%20thurai%207.webp"
     },
     {
       "id": "GOD JEWELL/KANDA BARANAM/Gemini_Generated_Image_6m4i1i6m4i1i6m4i.png",
